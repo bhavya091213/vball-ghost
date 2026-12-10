@@ -1,0 +1,45 @@
+# Python / virtual environments
+.venv/
+.venv-export/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Profiling output
+p.out
+*.prof
+
+# Rendered videos (contain broadcast footage and music; not redistributable)
+paper/video/
+
+# Figures containing broadcast video frames (not redistributable)
+paper/figures/examples.png
+paper/figures/examples.svg
+# paper.html embeds every figure as base64, including the broadcast-frame figure
+paper/paper.html
+
+# Video / frame files in general (source footage must never be committed)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Secrets and local tool config
+.env
+.env.*
+.claude/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

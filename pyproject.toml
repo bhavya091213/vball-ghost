@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vbghost"
+version = "0.1.0"
+description = "Volleyball ghost defender: data loading, court geometry and event extraction"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "opencv-python"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "real_extras: reads real tracking/ball files under the data root",
+    "raw_dataset: needs the raw Volleyball dataset (frames + annotations.txt)",
+]
